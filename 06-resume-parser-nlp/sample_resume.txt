@@ -1,0 +1,26 @@
+Priya Sharma
+priya.sharma@example.com | +91 98765 43210 | Pune, India
+
+Summary
+Data analyst with 2 years of experience turning messy data into dashboards and insights.
+
+Skills
+Python, Pandas, NumPy, SQL, Power BI, Excel, Git, Machine Learning, Azure
+
+Experience
+Data Analyst, Infosys - Jan 2024 to Present
+- Built Power BI dashboards used by 40+ managers
+- Automated weekly Excel reports with Python and Pandas, saving 6 hours a week
+
+Data Science Intern, Tata Consultancy Services - Jun 2023 to Dec 2023
+- Trained a scikit-learn model to predict customer churn
+
+Education
+B.Sc. Computer Science, University of Delhi, 2023
+
+Projects
+House Price Predictor - regression model with scikit-learn
+Job Tracker - Python script using the Notion API
+
+Certifications
+Microsoft PL-300 Power BI Data Analyst

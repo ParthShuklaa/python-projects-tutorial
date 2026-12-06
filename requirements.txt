@@ -1,0 +1,19 @@
+# 02, 08
+requests>=2.31
+python-dotenv>=1.0
+# 03
+fastapi>=0.110
+uvicorn>=0.29
+pytest>=8.0
+httpx>=0.27
+# 04
+streamlit>=1.35
+anthropic>=0.40
+openai>=1.30
+# 06
+spacy>=3.7
+pypdf>=4.0
+# 07
+pandas>=2.0
+scikit-learn>=1.4
+joblib>=1.3

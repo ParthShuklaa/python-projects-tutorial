@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.joblib
+parsed_resume.json
+demo_downloads/
+.pytest_cache/
